@@ -1,12 +1,13 @@
 # Straitjacket Studio
 
-![Straitjacket Studio](preview.png)
+![Straitjacket Studio](preview.gif)
 
 **The Discord toolkit for Anime Asylum VIPs.** Made by **The Warden**.
 
 - 📚 **Library**: Asylum Originals emojis, stickers and GIFs, anime GIFs and stickers, every emoji in Discord's style, and animated emojis
 - ✂️ **Emoji & Sticker Maker**: turn any picture or GIF into a Discord emoji or sticker, sized to fit Discord's limits
-- 🖼️ **Image Tools** and 🎞️ **GIF Tools**: resize, crop, compress, speed up, reverse, add text
+- 🔊 **Soundboard**: turn any sound or video into a Discord soundboard sound, plus 18 Asylum Original sounds and free sound effects
+- 🖼️ **Image Tools** and 🎞️ **GIF Tools**: resize, crop, compress, speed up, reverse, add text, and turn videos into GIFs
 - 🔎 **Emoji Finder** and ✒️ **Fancy Text**: 50+ text styles for names and messages
 - ⏰ **Timestamps**: times that show up in everyone's own time zone
 - 🤖 **AI Writer**: announcements, events, rules, welcome messages and more
